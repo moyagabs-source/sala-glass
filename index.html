@@ -5,7 +5,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <script>if(/github\.io$/.test(location.hostname)||/[?&]tv/.test(location.search))document.documentElement.classList.add('lite')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700&family=DM+Mono:wght@300;400;500&family=Doto:wght@700;900&family=Geist:wght@200;300;400;500;600;700&family=Instrument+Serif&family=Metal+Mania&family=Special+Elite&family=UnifrakturCook:wght@700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700&family=DM+Mono:wght@300;400;500&family=Doto:wght@700;900&family=Geist:wght@200;300;400;500;600;700&family=Instrument+Serif&family=Rubik+Distressed&family=Sedgwick+Ave+Display&display=swap">
 <style>
 /* Layout: lienzo fijo de TV 1920x1080. Bienvenida arriba, reloj a la izquierda, clima a la derecha y seis apps abajo.
    El ambiente sigue la hora del día. */
@@ -740,37 +740,56 @@ html{text-rendering:geometricPrecision;-webkit-font-smoothing:antialiased}
 .nmB.on{opacity:1}
 .nmB.hit{animation:nmZoom 3.6s linear}
 @keyframes nmZoom{0%{transform:scale(1.22)}5%{transform:scale(1.04)}100%{transform:scale(1.1)}}
-#nmTone{background:repeating-linear-gradient(0deg,rgba(0,0,0,.34) 0 2px,transparent 2px 5px),radial-gradient(ellipse at 50% 46%,rgba(70,0,0,.12) 30%,rgba(0,0,0,.86) 100%)}
-#nmFlash{background:#b00012;opacity:0}
+#nmTone{background:repeating-linear-gradient(0deg,rgba(0,0,0,.34) 0 2px,transparent 2px 5px),radial-gradient(ellipse at 50% 46%,rgba(40,22,0,.10) 30%,rgba(0,0,0,.86) 100%)}
+#nmFlash{background:#ff6a00;opacity:0}
 #nmFlash.hit{animation:nmFlash .5s ease-out}
 @keyframes nmFlash{from{opacity:.42}to{opacity:0}}
 #nmShake.hit{animation:nmShake .3s steps(6)}
 @keyframes nmShake{0%{transform:translate(0,0)}20%{transform:translate(-16px,9px)}40%{transform:translate(13px,-11px)}60%{transform:translate(-9px,-6px)}80%{transform:translate(6px,5px)}100%{transform:none}}
-#nmDrip{position:absolute;left:0;top:0;width:1920px;height:150px}
-#nmLogo{position:absolute;left:0;right:0;top:74px;text-align:center;font:400 132px/1 "Metal Mania",fantasy;color:#e9e4df;text-shadow:0 0 2px #000,5px 6px 0 #8d000f,0 0 34px rgba(0,0,0,.9)}
-.nmP{position:absolute;top:236px;width:560px;height:620px;display:grid;place-items:center}
-#nmP0{left:56px;--r:-6deg}
-#nmP1{right:56px;--r:5deg}
-.nmP img{max-width:510px;max-height:590px;min-width:470px;border:12px solid #efece6;box-shadow:0 18px 40px rgba(0,0,0,.75);transform:rotate(var(--r))}
+#nmTape{position:absolute;left:0;top:0;width:100%;height:34px;background:repeating-linear-gradient(135deg,#ffb800 0 34px,#0c0c0c 34px 68px);border-bottom:4px solid #0c0c0c}
+#nmLogo{position:absolute;left:0;right:0;top:62px;text-align:center;font:400 118px/1 "Rubik Distressed",Impact,sans-serif;letter-spacing:-.02em;text-transform:uppercase;color:#eef0ea;text-shadow:6px 6px 0 #0c0c0c}
+#nmLogo b,#nmGo b{font-weight:400;display:inline-block;transform:scaleX(-1)}
+#nmLogo span{color:#ff6a00;margin-left:.14em}
+#nmP0{position:absolute;left:1262px;top:196px;width:600px;height:440px;display:grid;place-items:center;--r:3deg}
+.nmP img{max-width:540px;max-height:420px;min-height:330px;border:10px solid #14150f;outline:3px solid #8b9088;box-shadow:0 18px 40px rgba(0,0,0,.75);transform:rotate(var(--r))}
 .nmP.hit img{animation:nmSlam .22s cubic-bezier(.2,.9,.3,1)}
 @keyframes nmSlam{from{opacity:0;transform:rotate(calc(var(--r)*-2)) scale(1.7)}to{opacity:1;transform:rotate(var(--r))}}
-#nmCap{position:absolute;left:640px;right:640px;top:300px;height:430px;display:grid;place-items:center;text-align:center;text-wrap:balance;font:700 82px/1.08 "UnifrakturCook",serif;color:#fff;text-shadow:0 0 3px #000,0 4px 0 #000,0 0 30px #000}
-#nmCap.t1{font:400 62px/1.2 "Special Elite",monospace}
-#nmCap.t2{font:400 86px/1.05 "Metal Mania",fantasy;color:#ff2036}
-#nmCap.hit{animation:nmIn .2s steps(3)}
-@keyframes nmIn{from{opacity:0;transform:scale(1.3)}to{opacity:1;transform:none}}
-.nmBtn{position:absolute;left:50%;outline:0;color:#fff;background:#8d000f;border:4px solid #e9e4df;border-radius:0;transition:transform .15s ease;transform:translateX(-50%)}
-.nmBtn:focus,.nmBtn:hover{background:#d0001a;box-shadow:0 0 0 6px #000,0 0 0 10px #d0001a}
-#nmMore{top:812px;height:88px;padding:6px 46px 0;font:400 42px/1 "Metal Mania",fantasy;white-space:nowrap}
-#nmBar{position:absolute;left:0;right:0;bottom:0;height:92px;overflow:hidden;background:#050805;border-top:4px solid #5c5f5a;font:400 32px/92px "DM Mono",monospace;color:#27e04a;white-space:nowrap}
+#nmCov{position:absolute;left:44px;top:190px;width:620px;height:620px}
+#nmArtBox{position:absolute;left:100px;top:100px;width:420px;height:420px;background:#0c0c0c;overflow:hidden}
+#nmArt{width:100%;height:100%;object-fit:cover;display:block}
+#nmArt.hit{animation:nmThump .45s ease-out}
+@keyframes nmThump{from{transform:scale(1.09)}to{transform:none}}
+#nmCov svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#nmViz{position:absolute;left:1272px;width:580px;top:660px;height:150px;display:flex;gap:6px}
+#nmViz i{flex:1;background:linear-gradient(#ff6a00,#b6ff1a 45%);border:3px solid #0c0c0c;transform-origin:50% 100%;transform:scaleY(.03);transition:transform .11s linear;will-change:transform}
+#nmLyr{position:absolute;left:684px;width:560px;top:200px;height:570px;display:flex;flex-direction:column;justify-content:center;gap:34px;text-align:center;font:400 36px/1.2 "Sedgwick Ave Display",cursive;color:rgba(255,255,255,.6);text-shadow:0 0 4px #000,0 2px 0 #000,0 0 22px #000}
+#nmLyr div{text-wrap:balance}
+#nmNow{font-size:74px;line-height:1.08;color:#fff}
+#nmNow.long{font-size:56px}
+#nmNow.hit{animation:nmIn .16s steps(3)}
+@keyframes nmIn{from{opacity:0;transform:scale(1.12)}to{opacity:1;transform:none}}
+#nmFly{position:absolute;inset:0;pointer-events:none}
+#nmFly div{position:absolute;left:50%;top:78%;width:190px;margin:-50px 0 0 -95px;opacity:0;animation:nmFly var(--t) cubic-bezier(.3,.1,.7,1) var(--w) both}
+@keyframes nmFly{0%{opacity:0;transform:scale(.15)}12%{opacity:1}85%{opacity:1}100%{opacity:0;transform:translate(var(--x),var(--y)) rotate(var(--a)) scale(var(--s))}}
+#nmFly svg{display:block;width:100%;overflow:visible}
+#nmFly .bat svg{animation:nmFlap .24s ease-in-out infinite alternate}
+@keyframes nmFlap{from{transform:scaleX(1)}to{transform:scaleX(.42)}}
+#nmDark{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}
+#nmDark.hit{animation:nmDark 1.7s ease-out}
+@keyframes nmDark{0%{opacity:0}8%{opacity:.8}14%{opacity:.2}20%{opacity:.78}70%{opacity:.6}100%{opacity:0}}
+.nmBtn{position:absolute;left:50%;outline:0;color:#fff;background:#0c0c0c;border:4px solid #ff6a00;border-radius:0;transition:transform .15s ease;transform:translateX(-50%)}
+.nmBtn:focus,.nmBtn:hover{background:#ff6a00;color:#0c0c0c;box-shadow:0 0 0 6px #0c0c0c,0 0 0 10px #ff6a00}
+#nmMore{top:800px;height:80px;padding:0 40px;font:400 42px/1 "Rubik Distressed",Impact,sans-serif;white-space:nowrap}
+#nmNext{top:906px;height:54px;padding:0 26px;border-width:3px;font:400 26px/1 "Rubik Distressed",Impact,sans-serif;white-space:nowrap}
+#nmBar{position:absolute;left:0;right:0;bottom:0;height:92px;overflow:hidden;background:#050805;border-top:4px solid #5c5f5a;font:400 32px/92px "DM Mono",monospace;color:#b6ff1a;white-space:nowrap}
 #nmRun{display:inline-block;will-change:transform;animation:nmRun 34s linear infinite}
 @keyframes nmRun{to{transform:translateX(-50%)}}
 #nmGate{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.34}
-#nmGo{top:50%;margin-top:-150px;width:1240px;height:300px;padding:14px 40px 0;font:400 112px/1.02 "Metal Mania",fantasy}
+#nmGo{top:50%;margin-top:-150px;width:1240px;height:300px;padding:14px 40px 0;text-transform:uppercase;font:400 104px/1.05 "Rubik Distressed",Impact,sans-serif}
 #nmGo:focus{animation:nmPulse .83s ease-in-out infinite}
 @keyframes nmPulse{50%{transform:translateX(-50%) scale(1.035)}}
-#nmWarn{position:absolute;left:0;right:0;top:760px;text-align:center;font:400 38px/1.3 "Special Elite",monospace;color:#d8d2cc}
-#nmHint{position:absolute;left:56px;top:164px;font-size:24px;color:rgba(255,255,255,.72);background:none;text-shadow:0 0 8px #000}
+#nmWarn{position:absolute;left:0;right:0;top:760px;text-align:center;font:400 52px/1.2 "Sedgwick Ave Display",cursive;color:#eef0ea}
+#nmHint{position:absolute;left:56px;top:70px;font-size:24px;color:rgba(255,255,255,.72);background:none;text-shadow:0 0 8px #000}
 #gzArrow,#svArrow{transition:opacity .2s ease,transform .2s cubic-bezier(.22,.8,.24,1)}
 #gzArrow:focus,#svArrow:focus{transform:scale(1.08)}
 /* Empty music block: when selected, the whole block grows a touch. */
@@ -881,19 +900,24 @@ html:not(.nothing).lite #weather,html:not(.nothing).lite #mid #nMusic:not(.empty
     </div>
     <div id="nm" class="out" hidden>
       <img id="nmGate" class="nmG" alt="">
-      <button id="nmGo" class="nmBtn nmG" data-f>Activar modo<br>Nu Metal</button>
-      <div id="nmWarn" class="nmG">bajo tu propio riesgo emocional</div>
+      <button id="nmGo" class="nmBtn nmG" data-f>Activar modo<br><b>N</b>u Metal</button>
+      <div id="nmWarn" class="nmG">pantalón ancho obligatorio</div>
       <div id="nmShake" class="nmL">
         <img class="nmB" id="nmB0" alt=""><img class="nmB" id="nmB1" alt="">
         <div id="nmTone"></div><div id="nmFlash"></div>
-        <svg id="nmDrip" viewBox="0 0 1920 150" aria-hidden="true"><path fill="#8d000f" d="M0 0H1920V26C1890 26 1896 78 1880 78S1868 30 1838 30 1816 118 1800 118 1786 36 1752 34 1722 62 1708 62 1690 28 1640 28 1602 92 1586 92 1570 30 1500 28 1452 54 1436 54 1420 26 1340 24 1010 22 930 24 560 26 520 28 486 66 470 66 454 30 400 30 366 104 350 104 336 34 290 32 256 56 242 56 226 30 182 30 160 134 144 134 130 34 96 32 72 72 56 72 40 28 0 28Z"/></svg>
-        <div id="nmLogo">Modo Nu Metal</div>
-        <div class="nmP" id="nmP0"><img alt=""></div><div class="nmP" id="nmP1"><img alt=""></div>
-        <div id="nmCap"></div>
+        <div id="nmTape"></div>
+        <div id="nmLogo">Modo <span><b>N</b>u Metal</span></div>
+        <div id="nmCov"><div id="nmArtBox"><img id="nmArt" alt=""></div><svg viewBox="0 0 620 620" aria-hidden="true"><defs><linearGradient id="nmCh" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="620" y2="620"><stop offset="0" stop-color="#f4f6f0"/><stop offset=".3" stop-color="#7d837b"/><stop offset=".5" stop-color="#e9ece4"/><stop offset=".72" stop-color="#5d625b"/><stop offset="1" stop-color="#d9ddd3"/></linearGradient></defs><g fill="url(#nmCh)" stroke="#0c0c0c" stroke-width="3" stroke-linejoin="round"><g id="nmQ"><path d="M86 86C54 88 22 66 4 4 34 44 62 54 100 58L100 86Z"/><path d="M104 74C138 70 166 54 178 16 184 50 206 68 250 74L250 86 104 86Z"/><path d="M244 78C276 70 296 46 310 -14L310 86 244 86Z"/><path d="M122 62C128 40 120 24 104 12 140 18 148 46 138 66Z"/><path d="M206 62C200 44 208 30 224 22 220 40 226 52 240 64Z"/><g transform="matrix(0 1 1 0 0 0)"><path d="M86 86C54 88 22 66 4 4 34 44 62 54 100 58L100 86Z"/><path d="M104 74C138 70 166 54 178 16 184 50 206 68 250 74L250 86 104 86Z"/><path d="M244 78C276 70 296 46 310 -14L310 86 244 86Z"/><path d="M122 62C128 40 120 24 104 12 140 18 148 46 138 66Z"/><path d="M206 62C200 44 208 30 224 22 220 40 226 52 240 64Z"/></g></g><use href="#nmQ" transform="matrix(-1 0 0 1 620 0)"/><use href="#nmQ" transform="matrix(1 0 0 -1 0 620)"/><use href="#nmQ" transform="matrix(-1 0 0 -1 620 620)"/><path fill-rule="evenodd" d="M80 80H540V540H80ZM98 98V522H522V98Z"/></g><rect x="89" y="89" width="442" height="442" fill="none" stroke="#0c0c0c" stroke-width="3" stroke-dasharray="3 10"/></svg></div>
+        <div id="nmLyr"><div id="nmPast"></div><div id="nmNow"></div><div id="nmThen"></div></div>
+        <div class="nmP" id="nmP0"><img alt=""></div>
+        <div id="nmViz"></div>
       </div>
+      <div id="nmDark"></div>
       <button id="nmMore" class="nmBtn nmL" data-f>Más oscuridad</button>
+      <button id="nmNext" class="nmBtn nmL" data-f>Otra canción</button>
+      <div id="nmFly"></div>
       <div id="nmBar" class="nmL"><div id="nmRun"></div></div>
-      <button id="nmHint">← Volver a la luz</button>
+      <button id="nmHint">← Volver</button>
     </div>
     <button id="nmArrow" aria-label="Abrir modo Nu Metal"><svg viewBox="0 0 12 24"><path d="M2 3l8 9-8 9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
     <button id="rlArrow" aria-label="Abrir ruleta"><svg viewBox="0 0 12 24"><path d="M10 3L2 12l8 9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -1564,7 +1588,7 @@ function startMusic(){
     player.addListener('ready',({device_id})=>{spDevice=device_id});
     player.addListener('not_ready',()=>{spDevice=null});
     player.addListener('player_state_changed',st=>{
-      if(nmLive){if(st&&nmOn)nmSong(st.track_window.current_track.artists[0].name+' - '+st.track_window.current_track.name);return}
+      if(nmLive){if(st&&nmOn)nmState(st);return}
       if(nmGhost){if(!st||st.paused)return musicUI(null);nmGhost=false}
       if(!st)return musicUI(null);
       const t=st.track_window.current_track;
@@ -1922,19 +1946,59 @@ function rlShow(n){
 $('rlSpin').onclick=rlSpin;$('rlHint').onclick=rlClose;$('rlArrow').onclick=rlOpen;
 
 /* Nu metal mode. Leaving it stops its song and puts back whatever was playing before, at the same second. */
-const NM='numetal/',NM_F=9,NM_P=10,NM_STEP=900;
-const NM_SONGS=['40rvBMQizxkIqnjPdEWY1v','61mWefnWQOLf90gepjOCb3','3RAFcUBrCNaboRXoP3S5t1','5cZqsjVs6MevCnAkasbEOX','0snQkGI5qnAmohLE7jTsTn'].map(i=>'spotify:track:'+i);
-const NM_CAPS=['Nadie me entiende','mamá, no es una fase','Mi alma es negra como mi café','xX lloro en mayúsculas Xx','Odio a todos menos a mi perro','no estoy triste, estoy en silencio','La oscuridad me firmó el flog','perdón por mis tildes, estoy sufriendo','Nací roto y sin garantía','mi flequillo tapa mi dolor'];
+const NM='numetal/',NM_F=9,NM_P=20,NM_STEP=900;
+/* every visit starts on the next one of the list */
+const NM_SONGS=['7h2EZbGSzzIGgAFzJXHz99','0S38Oso3I9vpDXcTb7kYt9','40rvBMQizxkIqnjPdEWY1v','4bkPAARkDov1lV05emEF7a','61mWefnWQOLf90gepjOCb3','2OMjHcniFxzijWX7EaBrXE','5krhWYmWIKJhI96deUujm8','6wqJeItl3Vc3az4ZicSQAB','1LLiDI21J4WWlmqk7zsm9v','2Gt7fjNlx901pPRkvBiNBZ','5cZqsjVs6MevCnAkasbEOX','4otwFzkVBdVNTBu7gxJA4A','3RAFcUBrCNaboRXoP3S5t1','21eMasL93nEafqRwlI851z','31rneVrsMC6jefCoDyQKam','0snQkGI5qnAmohLE7jTsTn','56fiFTRrSiHHH3gBeaTg2P'].map(i=>'spotify:track:'+i);
+const NM_OWN=[['metal.mp3','Metalmania'],['metal2.mp3','Death and Axes']];
 let nmOn=false,nmLive=false,nmGhost=false,nmFrom=null,nmTimer=0,nmN=0,nmPrev=null,nmSpot=false,nmHeld=false,nmAudio=null,nmJob=Promise.resolve(),nmReady=false;
 const nmHit=el=>{el.classList.remove('hit');void el.offsetWidth;el.classList.add('hit')};
 function nmSong(t){
-  const one='▶ '+t.toUpperCase()+'  ★  xX_DaRk_AnGeL_Xx está sufriendo  ★  firmen mi flog o mueran  ★  estado: no disponible (para el amor)  ★  ';
+  const one='▶ '+t.toUpperCase()+'  ★  sube el volumen  ★  perdón, vecinos  ★  se abre el mosh en la sala  ★  cadena en el pantalón  ★  ';
   $('nmRun').textContent=one+one;
 }
+/* The song on stage: its cover, its words and where it is. */
+let nmKey='',nmBase=0,nmAt=0,nmPlay1=false,nmDur=0,nmRows=[],nmRow=-2,nmTick=0,nmOwn=0;
+const nmPos=()=>nmPlay1?nmBase+(performance.now()-nmAt)/1000:nmBase;
+function nmSay(t,a,b){const l=$('nmNow');$('nmPast').textContent=a||'';$('nmThen').textContent=b||'';l.textContent=t;l.className=t.length>38?'long':'';nmHit(l)}
+function nmState(st){
+  const t=st.track_window.current_track,a=t.artists[0].name;
+  nmBase=st.position/1000;nmAt=performance.now();nmPlay1=!st.paused;nmDur=(st.duration||t.duration_ms||0)/1000;nmRow=-2;
+  if(t.uri===nmKey)return;
+  nmKey=t.uri;nmSong(a+' - '+t.name);
+  const u=bestImage(t.album.images,460);if(u)$('nmArt').src=u;
+  nmWords(t.uri,t.name,a);
+}
+function nmWords(key,name,artist){
+  nmRows=[];nmRow=-2;nmSay('♪');
+  const clean=name.replace(/\s+-\s+.*$/,'').replace(/\s*\((feat|ft|with|con)\b.*?\)/i,'').trim();
+  fetch('https://lrclib.net/api/search?track_name='+encodeURIComponent(clean)+'&artist_name='+encodeURIComponent(artist)).then(r=>{if(!r.ok)throw 0;return r.json()}).then(list=>{
+    if(key!==nmKey)return;
+    const x=lyrPick(list,nmDur);if(!x)throw 0;
+    if(x.syncedLyrics)nmRows=x.syncedLyrics.split(/\r?\n/).map(l=>{const m=l.match(/^\[(\d+):(\d+(?:\.\d+)?)\](.*)$/);return m&&[+m[1]*60+ +m[2],m[3].trim()]}).filter(Boolean);
+    else{   // words without timing: spread along the song
+      const rows=x.plainLyrics.split('\n').map(l=>l.trim()).filter(Boolean),all=rows.reduce((n,l)=>n+l.length+8,0);let seen=0;
+      nmRows=rows.map(l=>{const t=nmDur*(.07+.86*seen/all);seen+=l.length+8;return [t,l]});
+    }
+    nmRow=-2;
+  }).catch(()=>{if(key===nmKey)nmSay('sin letra, puro riff')});
+}
+/* Spotify keeps its sound locked, so the bars follow a drum pattern instead of the real signal. */
+function nmBars(){
+  const p=nmPos(),b=(p*2)%1,off=(p*2+.5)%1,kick=Math.pow(1-b,2.2),snare=Math.floor(p*2)%2?Math.pow(1-b,1.6):0,hat=Math.pow(1-off,1.5);
+  const bars=$('nmViz').children,m=(bars.length-1)/2;
+  for(let i=0;i<bars.length;i++){
+    const d=Math.abs(i-m)/m;   // lows in the middle, highs at the sides
+    const v=nmPlay1?.08+(1-d)*kick*.85+(1-Math.abs(d-.45)*2)*snare*.5+d*hat*.45+Math.random()*.3:.03;
+    bars[i].style.transform='scaleY('+Math.max(.03,Math.min(1,v)).toFixed(3)+')';
+  }
+  if(!nmRows.length)return;
+  let n=-1;while(n+1<nmRows.length&&nmRows[n+1][0]<=p+.35)n++;
+  if(n!==nmRow){nmRow=n;const w=i=>nmRows[i]?nmRows[i][1]:'';nmSay(w(n)||'♪',w(n-1),w(n+1))}
+}
 function nmOpen(){
-  nmFrom=document.activeElement;$('nmGate').src=NM+'f9.jpg';$('nm').hidden=false;
+  nmFrom=document.activeElement;$('nmGate').src=NM+'f1.jpg';$('nm').hidden=false;
   if(!nmReady){   // fetched on the way in, so the cuts never wait
-    nmReady=true;
+    nmReady=true;for(let i=0;i<21;i++)$('nmViz').append(document.createElement('i'));
     for(let i=1;i<=NM_F;i++)new Image().src=NM+'f'+i+'.jpg';
     for(let i=1;i<=NM_P;i++)new Image().src=NM+'p'+i+'.jpg';
   }
@@ -1947,22 +2011,39 @@ function nmBeat(){
     const on=$('nmB'+n%2),off=$('nmB'+(1-n%2));
     on.src=NM+'f'+(n%NM_F+1)+'.jpg';on.classList.add('on');off.classList.remove('on');
     nmHit(on);nmHit($('nmFlash'));nmHit($('nmShake'));
-  }else if(k===2){
-    const c=$('nmCap');c.className='t'+n%3;c.textContent=NM_CAPS[n%NM_CAPS.length];nmHit(c);
-  }else{
-    const b=$('nmP'+(k===1?0:1));b.firstChild.src=NM+'p'+((n*2+(k===1?0:1))%NM_P+1)+'.jpg';nmHit(b);
-  }
+  }else if(k===2)nmHit($('nmArt'));
+  if(k===1||k===3){const b=$('nmP0');b.firstChild.src=NM+'p'+((n*2+(k===1?0:1))%NM_P+1)+'.jpg';nmHit(b)}
 }
 function nmStart(){
   if(nmOn)return;
-  nmOn=true;nmN=0;$('nm').classList.add('live');nmSong('Cargando odio');
+  nmOn=true;nmN=0;$('nm').classList.add('live');nmSong('Conectando amplificadores');nmKey='';nmRows=[];nmBase=0;nmPlay1=false;$('nmArt').src=NM+'f1.jpg';nmSay('♪');
   nmBeat();nmBeat();nmBeat();nmBeat();
-  nmTimer=setInterval(nmBeat,NM_STEP);
+  nmTimer=setInterval(nmBeat,NM_STEP);nmTick=setInterval(nmBars,110);
   focus($('nmMore'));
   nmJob=nmJob.then(nmPlay).catch(nmLocal);
 }
-/* one press, one full change of scene */
-function nmMore(){clearInterval(nmTimer);nmN=Math.ceil(nmN/4)*4;for(let i=0;i<4;i++)nmBeat();nmTimer=setInterval(nmBeat,NM_STEP)}
+/* More darkness: lights out and a flock bursts from the button; bats, then skulls, then both */
+const NM_BAT='<svg viewBox="0 0 200 100"><path fill="#050505" stroke="#ff6a00" stroke-width="2" d="M100 34L93 20 90 34C80 36 76 42 72 46 62 20 34 8 2 12 18 24 22 40 20 58 34 48 46 52 54 68 62 58 74 60 82 74L100 92 118 74C126 60 138 58 146 68 154 52 166 48 180 58 178 40 182 24 198 12 166 8 138 20 128 46 124 42 120 36 110 34L107 20Z"/><path fill="#ff6a00" d="M92 44l6 4-6 2zM108 44l-6 4 6 2z"/></svg>';
+const NM_SKULL='<svg viewBox="0 0 200 200"><path fill="#e8eae2" stroke="#0c0c0c" stroke-width="7" d="M100 14C48 14 22 50 24 92 25 116 36 128 50 136L54 172H76V156H88V178H112V156H124V172H146L150 136C164 128 175 116 176 92 178 50 152 14 100 14Z"/><path fill="#0c0c0c" d="M44 82L88 94C88 118 74 126 60 122 46 118 40 100 44 82ZM156 82L112 94C112 118 126 126 140 122 154 118 160 100 156 82ZM100 112L112 138H88Z"/></svg>';
+let nmWave=0,nmFlyT=0;
+function nmMore(){
+  const kind=nmWave++%3,box=$('nmFly');box.textContent='';clearTimeout(nmFlyT);
+  for(let i=0;i<18;i++){
+    const sk=kind===1||(kind===2&&i%3===0),d=document.createElement('div'),a=Math.PI*(i+Math.random()*.7)/18,r=900+Math.random()*350;
+    d.className=sk?'':'bat';d.innerHTML=sk?NM_SKULL:NM_BAT;
+    const v={x:Math.round(-Math.cos(a)*r*1.1)+'px',y:Math.round(-Math.sin(a)*r)+'px',a:Math.round(Math.random()*50-25)+'deg',s:(.7+Math.random()*1.5).toFixed(2),t:(1.1+Math.random()*.8).toFixed(2)+'s',w:(Math.random()*.35).toFixed(2)+'s'};
+    for(const k in v)d.style.setProperty('--'+k,v[k]);
+    box.append(d);
+  }
+  nmFlyT=setTimeout(()=>{box.textContent=''},2500);
+  nmHit($('nmDark'));nmHit($('nmShake'));
+}
+/* next song, with a full change of scene */
+function nmNext(){
+  clearInterval(nmTimer);nmN=Math.ceil(nmN/4)*4;for(let i=0;i<4;i++)nmBeat();nmTimer=setInterval(nmBeat,NM_STEP);
+  if(nmSpot&&nmLive)player.nextTrack().catch(()=>{});
+  else if(nmAudio&&!nmAudio.paused){nmOwn++;nmLocal()}
+}
 const nmSend=body=>spApi('/me/player/play?device_id='+spDevice,'PUT',body);
 async function nmPlay(){
   nmPrev=null;nmSpot=false;
@@ -1974,16 +2055,19 @@ async function nmPlay(){
     nmPrev={ctx:st.context&&st.context.uri,uri:w.current_track.uri,uris:[...w.previous_tracks,w.current_track,...w.next_tracks].map(t=>t.uri),pos:st.position,paused:st.paused};
   }
   nmLive=true;nmSpot=true;
-  const r=await nmSend({uris:NM_SONGS,offset:{position:0}});
+  const at=(store.get('sala-nm')||0)%NM_SONGS.length;store.set('sala-nm',at+1);
+  const r=await nmSend({uris:[...NM_SONGS.slice(at),...NM_SONGS.slice(0,at)],offset:{position:0}});
   if(!r.ok){nmLive=nmSpot=false;return nmLocal()}
 }
 function nmLocal(){   // without Spotify the mode brings its own song
   nmLive=nmSpot=false;
   if(!nmOn)return;
   if(player&&nmPrev&&!nmPrev.paused){nmHeld=true;player.pause().catch(()=>{})}
-  if(!nmAudio){nmAudio=new Audio(NM+'metal.mp3');nmAudio.loop=true}
-  nmAudio.currentTime=0;nmAudio.play().catch(()=>{});
-  nmSong('Kevin MacLeod - Metalmania (CC BY)');
+  const [file,name]=NM_OWN[nmOwn%NM_OWN.length];
+  if(!nmAudio){nmAudio=new Audio();nmAudio.loop=true}
+  nmAudio.src=NM+file;nmAudio.play().then(()=>{nmBase=0;nmAt=performance.now();nmPlay1=nmOn}).catch(()=>{});
+  nmKey=file;nmRows=[];$('nmArt').src=NM+(nmOwn%2?'f6':'f2')+'.jpg';
+  nmSong('Kevin MacLeod - '+name+' (CC BY)');nmSay('sin letra, puro riff');
 }
 async function nmRestore(){
   if(!nmSpot)return;
@@ -2002,7 +2086,7 @@ async function nmRestore(){
 }
 function nmClose(){
   if($('nm').classList.contains('out'))return;
-  clearInterval(nmTimer);
+  clearInterval(nmTimer);clearInterval(nmTick);clearTimeout(nmFlyT);$('nmFly').textContent='';
   if(nmOn){
     nmOn=false;
     if(nmAudio)nmAudio.pause();
@@ -2013,7 +2097,7 @@ function nmClose(){
   $('nm').classList.add('out');tick();
   setTimeout(()=>{$('nm').hidden=true;$('nm').classList.remove('live');focus(nmFrom&&document.body.contains(nmFrom)&&nmFrom.offsetParent?nmFrom:$('rail').firstChild)},420);
 }
-$('nmGo').onclick=nmStart;$('nmMore').onclick=nmMore;$('nmHint').onclick=nmClose;$('nmArrow').onclick=nmOpen;
+$('nmGo').onclick=nmStart;$('nmMore').onclick=nmMore;$('nmNext').onclick=nmNext;$('nmHint').onclick=nmClose;$('nmArrow').onclick=nmOpen;
 
 /* Remote */
 function layerEl(){
@@ -2030,7 +2114,7 @@ document.querySelectorAll('#nGrid .n').forEach(n=>{n.dataset.f='';n.tabIndex=0})
 let navLast=null;
 function move(dx,dy){
   if(!$('rl').hidden){if(dx>0)rlClose();return}
-  if(!$('nm').hidden){if(dx<0&&!$('nm').classList.contains('out'))nmClose();return}
+  if(!$('nm').hidden){if(dx<0&&!$('nm').classList.contains('out'))nmClose();else if(dy&&nmOn){tick();focus($(dy>0?'nmNext':'nmMore'))}return}
   const list=items(),a=document.activeElement;
   if(!list.includes(a))return focus(list[0]);
   if(dx&&a===$('sSeek'))return toast('Pulsa OK para mover la canción');
